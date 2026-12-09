@@ -1,4 +1,4 @@
-1.**Zadání problému**
+**1. Zadání problému**
 
 Úkolem je navrhnou a vytvořit konzolovou aplikaci v C#, která bude simulovat provoz chytrého parkoviště. Aplikace by měla sledovat obsazenost jednotlivých parkovacích míst, dále zobrazovat příjezd, odjezd vozidel a aktuální statistiky parkoviště. 
 
